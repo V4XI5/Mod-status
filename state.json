@@ -4,9 +4,9 @@
     "internal-graphics": {
       "label": "Enhanced Internal Graphics",
       "badge": "status.json",
-      "status": "unverified",
-      "date": "2026-11-30",
-      "tested_build": "26949954",
+      "status": "working",
+      "date": "2026-12-11",
+      "tested_build": "27311695",
       "on_patch": "unverified"
     },
     "lod-fix": {
