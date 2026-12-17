@@ -1,11 +1,11 @@
 {
-  "latest_build": "27311695",
+  "latest_build": "27471360",
   "mods": {
     "internal-graphics": {
       "label": "Enhanced Internal Graphics",
       "badge": "status.json",
-      "status": "working",
-      "date": "2026-12-11",
+      "status": "unverified",
+      "date": "2026-12-17",
       "tested_build": "27311695",
       "on_patch": "unverified"
     },
@@ -18,5 +18,5 @@
       "on_patch": "broken"
     }
   },
-  "latest_version": "2.07.02"
+  "latest_version": "2.07.03"
 }
